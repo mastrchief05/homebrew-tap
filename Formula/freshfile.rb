@@ -1,8 +1,8 @@
 class Freshfile < Formula
   desc "Remove metadata from images, videos, audio, PDFs and documents"
   homepage "https://github.com/mastrchief05/FreshFile"
-  url "https://registry.npmjs.org/freshfile/-/freshfile-1.0.1.tgz"
-  sha256 "3ad73815b4bacf45f988e3e00461f80bb8a20742821f394a944be22ea0e83305"
+  url "https://registry.npmjs.org/freshfile/-/freshfile-1.1.0.tgz"
+  sha256 "5353de5f1bf5af764c018966108df1852c51b1ebdf74349ecb132e24db286f63"
   license "MIT"
 
   depends_on "node"

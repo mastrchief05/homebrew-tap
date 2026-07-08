@@ -4,10 +4,9 @@ Homebrew formulae for FreshFile tools.
 
 ```sh
 brew tap mastrchief05/tap
+brew trust mastrchief05/tap   # newer Homebrew asks once per third-party tap
 brew install freshfile
 ```
-
-(or in one line: `brew install mastrchief05/tap/freshfile`)
 
 This installs the `freshfile` CLI together with everything it needs
 (ExifTool, FFmpeg, ImageMagick, qpdf). Afterwards:
